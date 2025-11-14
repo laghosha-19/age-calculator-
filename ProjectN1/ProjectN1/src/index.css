@@ -1,0 +1,10 @@
+@font-face{
+    font-family: Poppins-Bold;
+    src: url(../age-calculator-app-main/assets/fonts/Poppins-Bold.ttf);
+}
+
+
+@theme{
+    --font-Poppins:Poppins,"sans-serif"
+}
+@import "tailwindcss"
